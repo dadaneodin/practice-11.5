@@ -274,8 +274,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e9e1daf4ae66ce43b1b09eb9a117e8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
-  particleSystema: {fileID: 0}
+  player: {fileID: 1391151846}
+  particleSystema: {fileID: 1166914904}
 --- !u!65 &60591143
 BoxCollider:
   m_ObjectHideFlags: 0
