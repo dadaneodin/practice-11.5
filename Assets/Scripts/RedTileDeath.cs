@@ -1,32 +1,27 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class RedTileDeath : MonoBehaviour
 {
     public GameObject player;
     public ParticleSystem particleSystema;
 
-    void ReloadScene()
+    void ShowLoseScreen()
     {
-        // SceneManager.LoadScene(0);
-        int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
-        SceneManager.LoadScene(currentSceneIndex);
+        if (MazeGameManager.Instance != null)
+        {
+            MazeGameManager.Instance.TriggerLose();
+        }
     }
-
 
     public void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            player.SetActive(false);
+            if (player != null) player.SetActive(false);
+            if (particleSystema != null) particleSystema.Play();
 
-            particleSystema.Play();
-
-            // Debug.Log("SceneManager.LoadScene(0);");
-
-            Invoke("ReloadScene", 0.8f);
+            Invoke("ShowLoseScreen", 0.8f);
         }
     }
 }
+
