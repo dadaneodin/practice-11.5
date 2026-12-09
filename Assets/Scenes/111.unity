@@ -225,7 +225,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 964308839}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6ded006e2f6de03beaa9fabcce9ef19c, type: 3}
+  m_Script: {fileID: 11500000, guid: b97f0b74c5cbb3c419a2a70be5475ae6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &964308844
@@ -237,7 +237,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 964308839}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf0db12073fa4ec24bf9a1e1ce739e8b, type: 3}
+  m_Script: {fileID: 11500000, guid: 99b06a24f916b5786a8d2bc6c7a998ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   useSimulatedSecondTouch: 1

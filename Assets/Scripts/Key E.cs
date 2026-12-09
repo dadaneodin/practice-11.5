@@ -1,26 +1,15 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class KeyE : MonoBehaviour
 {
-    public bool ePressed;
     public Animator animator;
 
-    void Start()
+    private void OnTriggerEnter(Collider other)
     {
-        
-    }
-
-    void Update()
-    {
-        ePressed = Input.GetKeyDown(KeyCode.E);
-        // Debug.Log("KeyE::Update(); -- ePressed:" + ePressed);
-        if (ePressed == true)
+        if (other.CompareTag("Player") && animator != null)
         {
-            animator.SetBool("ToOpen", !animator.GetBool("ToOpen"));
-            // animator.SetBool("ToOpen", true);
+            animator.SetBool("ToOpen", true);
         }
-        
     }
 }
+
