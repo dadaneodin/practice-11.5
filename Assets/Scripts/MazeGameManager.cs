@@ -13,6 +13,8 @@ public class MazeGameManager : MonoBehaviour
     [Header("Окна интерфейса (перетащите панели из Canvas)")]
     [SerializeField] private GameObject winPanel;
     [SerializeField] private GameObject losePanel;
+    [SerializeField] private GameObject resumePanel;
+    
     [SerializeField] private TMP_Text winCoinsText; // Текст в окне победы для вывода монет
 
     [Header("Настройки уровней")]
@@ -71,6 +73,11 @@ public class MazeGameManager : MonoBehaviour
         collectedCoins++;
     }
 
+    public void Pause()
+    {
+        Time.timeScale = 0f;
+    }
+
     // Вызывается при попадании шарика в зону победы
     public void TriggerWin()
     {
@@ -83,6 +90,7 @@ public class MazeGameManager : MonoBehaviour
             winPanel.SetActive(true);
             if (winCoinsText != null)
             {
+                resumePanel.SetActive(false);
                 winCoinsText.text = $"Ура! Ты прошел уровень!\nНабрано {collectedCoins} из {totalCoins} возможных очков";
             }
         }
@@ -112,16 +120,18 @@ public class MazeGameManager : MonoBehaviour
     public void LoadNextLevel()
     {
         Time.timeScale = 1f;
-        int currentIndex = SceneManager.GetActiveScene().buildIndex;
-        int nextIndex = currentIndex + 1;
+        int nextScene = SceneManager.GetActiveScene().buildIndex + 1;
+        SceneManager.LoadScene(nextScene);
+        // int currentIndex = SceneManager.GetActiveScene().buildIndex;
+        // int nextIndex = currentIndex + 1;
 
         // По ТЗ: после последнего уровня загружается первый игровой уровень (индекс 1, если 0 — это Меню)
-        if (nextIndex >= SceneManager.sceneCountInBuildSettings)
+        if (nextScene >= SceneManager.sceneCountInBuildSettings)
         {
-            nextIndex = 1; 
+            nextScene = 1; 
         }
 
-        SceneManager.LoadScene(nextIndex);
+        SceneManager.LoadScene(nextScene);
     }
 
     public void LoadMainMenu()
