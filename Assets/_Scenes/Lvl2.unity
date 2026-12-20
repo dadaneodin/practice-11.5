@@ -4980,7 +4980,6 @@ GameObject:
   - component: {fileID: 1237358335}
   - component: {fileID: 1237358334}
   - component: {fileID: 1237358333}
-  - component: {fileID: 1237358337}
   m_Layer: 0
   m_Name: Christmas_Tree_V1_00 (1)
   m_TagString: Untagged
@@ -5075,33 +5074,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 689858364}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!54 &1237358337
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1237358332}
-  serializedVersion: 4
-  m_Mass: 0.0001
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!1 &1265036391
 GameObject:
   m_ObjectHideFlags: 0
@@ -5114,7 +5086,6 @@ GameObject:
   - component: {fileID: 1265036394}
   - component: {fileID: 1265036393}
   - component: {fileID: 1265036392}
-  - component: {fileID: 1265036396}
   m_Layer: 0
   m_Name: Christmas_Tree_V1_00 (2)
   m_TagString: Untagged
@@ -5209,33 +5180,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 689858364}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!54 &1265036396
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1265036391}
-  serializedVersion: 4
-  m_Mass: 0.0001
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!1 &1393613908
 GameObject:
   m_ObjectHideFlags: 0
@@ -5353,7 +5297,6 @@ GameObject:
   - component: {fileID: 1395953137}
   - component: {fileID: 1395953136}
   - component: {fileID: 1395953135}
-  - component: {fileID: 1395953139}
   m_Layer: 0
   m_Name: Christmas_Tree_V1_00 (3)
   m_TagString: Untagged
@@ -5448,33 +5391,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 689858364}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!54 &1395953139
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1395953134}
-  serializedVersion: 4
-  m_Mass: 0.0001
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!1 &1406099049
 GameObject:
   m_ObjectHideFlags: 0
@@ -15472,7 +15388,6 @@ GameObject:
   - component: {fileID: 6955464527729827359}
   - component: {fileID: 6955464527731030305}
   - component: {fileID: 6955464527735157623}
-  - component: {fileID: 6955464527735157624}
   m_Layer: 0
   m_Name: Christmas_Tree_V1_00
   m_TagString: Untagged
@@ -15567,33 +15482,6 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: d610123bf820bda4892639ab406a04af, type: 3}
---- !u!54 &6955464527735157624
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6955464527728699735}
-  serializedVersion: 4
-  m_Mass: 0.0001
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!114 &7072035093122073774
 MonoBehaviour:
   m_ObjectHideFlags: 0
